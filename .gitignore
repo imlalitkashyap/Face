@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.playwright-cli/
+.aistudio/
+.DS_Store
+
+# Note: my-portrait.js contains your embedded photo.
+# Uncomment the line below if you do NOT want your photo committed to GitHub.
+# my-portrait.js
